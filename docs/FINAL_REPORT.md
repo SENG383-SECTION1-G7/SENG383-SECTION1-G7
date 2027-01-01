@@ -3,8 +3,9 @@
 **Course:** SENG 383 – Software Project III (Fall 2026)  
 **Team:** SENG383-SECTION1-G7 (Group 7)  
 **Project:** AI-Assisted Child Development Platform  
+**Demo Video (YouTube Unlisted):** https://youtu.be/KnBGY-nxbkc  
 **Repository:** https://github.com/SENG383-SECTION1-G7/SENG383-SECTION1-G7  
-**Jira Project:** `SSG123`  
+**Jira Project:** `SSG123` (https://cankayaseng2026.atlassian.net/jira/software/projects/SSG123/boards/3)  
 **Release Tag:** `v1.0`
 
 ---
